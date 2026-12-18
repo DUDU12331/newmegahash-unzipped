@@ -1,0 +1,43 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "mac": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "absolllute.installer",
+    "name": "Mega Hack Installer",
+    "version": "1.2.5",
+    "developer": "Absolute",
+    "description": "Mega Hack install & update manager",
+    "dependencies": {
+        "geode.node-ids": ">=v1.24.0"
+    },
+    "links": {
+        "homepage": "https://absolllute.com/",
+        "community": "https://discord.gg/agMrcTkm9M"
+    },
+    "tags": ["universal", "gameplay", "enhancement", "music", "utility", "customization", "cheat", "editor", "paid"],
+    "settings": {
+        "mega-title": {
+            "type": "title",
+            "name": "Mega Hack Installer"
+        },
+        "hide-when-updated": {
+            "name": "Hide Menu Button",
+            "description": "Hides the installer menu button when Mega Hack is up-to-date",
+            "type": "bool",
+            "default": false
+        },
+        "open-installer": {
+            "type": "custom:open-installer",
+            "name": ""
+        }
+    },
+    "resources": {
+        "sprites": [
+            "resources/mh-legacy-gold.png",
+            "resources/mh-new-gold.png"
+        ]
+    }
+}

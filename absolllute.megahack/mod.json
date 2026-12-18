@@ -1,0 +1,116 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "mac": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "absolllute.megahack",
+    "name": "Mega Hack",
+    "version": "9.3.1",
+    "developer": "Absolute",
+    "description": "#1 Geometry Dash mod menu",
+    "early-load": true,
+    "dependencies": {
+        "geode.node-ids": ">=v1.25.0",
+        "absolllute.installer": ">=v1.2.0"
+    },
+    "links": {
+        "homepage": "https://absolllute.com/",
+        "community": "https://discord.gg/agMrcTkm9M"
+    },
+    "api": {
+        "include": [
+            "include/ext/hackpro/basic_types.h",
+            "include/ext/Extensions.h"
+        ]
+    },
+    "settings": {
+        "launch": {
+            "name": "Launch Mega Hack",
+            "type": "keybind",
+            "category": "universal",
+            "default": "Tab"
+        },
+        "iconic": {
+            "name": "Launch Iconic",
+            "type": "keybind",
+            "category": "universal",
+            "default": []
+        },
+        "fav-title": {
+            "type": "title",
+            "name": "Favourites Options"
+        },
+        "fav": {
+            "name": "View Favourites",
+            "type": "keybind",
+            "category": "universal",
+            "default": []
+        },
+        "fav-next": {
+            "name": "Next Favourite",
+            "description": "Select the next favourites slice, clockwise",
+            "type": "keybind",
+            "category": "universal",
+            "default": []
+        },
+        "fav-prev": {
+            "name": "Previous Favourite",
+            "description": "Select the next favourites slice, counter-clockwise",
+            "type": "keybind",
+            "category": "universal",
+            "default": []
+        },
+        "interface-title": {
+            "type": "title",
+            "name": "Interface Options"
+        },
+        "interface": {
+            "name": "Interface",
+            "description": "Choose the type of interface to best suit your device:\n\nnxUI - the classic PC interface\n\ntabcore - the classic mobile interface",
+            "type": "string",
+            "one-of": ["default", "nxUI", "tabcore"],
+            "default": "default",
+            "platforms": ["win", "mac"]
+        },
+        "floater": {
+            "name": "Launch Button",
+            "description": "Change the behaviour of the floating launch button",
+            "type": "string",
+            "one-of": ["default", "visible", "hidden"],
+            "default": "default"
+        },
+        "keep-floater": {
+            "name": "Never Hide Launch Button",
+            "description": "Prevents the launch button from hiding while playing a level",
+            "type": "bool",
+            "default": false
+        }
+    },
+    "resources": {
+        "sprites": [
+            "resources/fav_inner.png",
+            "resources/fav_outer.png",
+            "resources/iconic_btn.png",
+            "resources/iconic_ghost_btn.png",
+            "resources/iconic_particles_btn.png",
+            "resources/iconic_sdc_off.png",
+            "resources/iconic_sdc_on.png",
+            "resources/MH_menu.png",
+            "resources/MH_new.png",
+            "resources/MH_open.png",
+            "resources/MH_play.png",
+            "resources/MH_playStop.png",
+            "resources/MH_rec.png",
+            "resources/MH_recStop.png",
+            "resources/MH_replay.png",
+            "resources/MH_save.png",
+            "resources/MH_settings.png",
+            "resources/jumpscare.png"
+        ],
+        "files": [
+            "resources/audio/jumpscare.mp3"
+        ]
+    }
+}
